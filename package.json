@@ -1,0 +1,14 @@
+{
+  "name": "ai-resume-analyzer-root",
+  "version": "1.0.0",
+  "description": "Root package to run AI Resume Analyzer",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "cd backend && node server.js",
+    "start:frontend": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
